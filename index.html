@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jim's Mowing Bellmere (North)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Jim's Mowing Bellmere (North)</h1>
+        <p>Welcome to professional lawn care and property maintenance services!</p>
+    </header>
+
+    <main>
+        <section id="quote-form">
+            <h2>Get Your Personalized Quote</h2>
+            <section id="services">
+                <h2>Our Services</h2>
+                <ul>
+                    <li><strong>Mowing:</strong> Professional lawn mowing for all property sizes.</li>
+                    <li><strong>Pressure Washing:</strong> Clean driveways, paths, and more.</li>
+                    <li><strong>Gutter Cleaning:</strong> Keep your gutters free of debris.</li>
+                    <li><strong>Window Cleaning:</strong> Sparkling clean windows for your home (includes sliding doors; select Inside, Outside, or Both, default is Outside).</li>
+                    <li><strong>Gardening:</strong> Custom gardening services (in-person quote required).</li>
+                </ul>
+            </section>
+            <form id="service-form">
+                <label for="service">Select Service:</label>
+                <select id="service" name="service" required>
+                    <option value="mowing">Mowing</option>
+                    <option value="pressure-washing">Pressure Washing</option>
+                    <option value="gutter-cleaning">Gutter Cleaning</option>
+                    <option value="window-cleaning">Window Cleaning</option>
+                    <option value="gardening">Gardening (In-Person Quote Required)</option>
+                </select>
+
+                <label for="full-name">Full Name:</label>
+                <input type="text" id="full-name" name="full-name" required>
+
+                <label for="address">Property Address:</label>
+                <input type="text" id="address" name="address" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Best Contact Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <div id="dynamic-input" style="display: none;">
+                    <label id="dynamic-label" for="dynamic-value"></label>
+                    <input type="number" id="dynamic-value" name="dynamic-value" min="0" required>
+                    <div id="service-note" style="font-size: 12px; color: #555; margin-top: 5px;"></div>
+                    <div id="test-price" style="font-weight: bold; color: #388E3C; margin-top: 5px;"></div>
+                </div>
+
+                <div id="window-options" style="display: none; margin-top: 10px;">
+                    <label><input type="checkbox" name="window-option" value="outside" checked> Outside</label>
+                    <label><input type="checkbox" name="window-option" value="inside"> Inside</label>
+                    <p style="font-size: 12px; color: #555;">Note: Selecting both Inside and Outside doubles the price per window.</p>
+                </div>
+
+                <button type="submit">Get Quote</button>
+                <p class="disclaimer">Disclaimer: All quotes provided through this online tool are estimates and subject to an in-person assessment. Due to variables such as property condition, accessibility, and specific service requirements, final pricing may vary. We will confirm your quote during an on-site evaluation.</p>
+            </form>
+            <div id="quote-result"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact us at: <a href="mailto:petrus.pretorius@jimsmowing.net">petrus.pretorius@jimsmowing.net</a></p>
+        <p>Visit us at: <a href="http://www.jimsmowingbellmerenorth.net">www.jimsmowingbellmerenorth.net</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

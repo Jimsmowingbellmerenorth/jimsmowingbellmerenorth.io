@@ -1,0 +1,118 @@
+body {
+    background-color: #4CAF50; /* Green background */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #388E3C;
+    color: white;
+    border-radius: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #388E3C;
+}
+
+#services {
+    margin-bottom: 20px; /* Space between services and form */
+}
+
+.disclaimer {
+    font-style: italic;
+    color: #555;
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #388E3C;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #2E7D32;
+}
+
+#quote-result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#dynamic-input {
+    display: flex;
+    flex-direction: column; /* Stack label and input vertically */
+    gap: 5px; /* Space between label and input */
+}
+
+#dynamic-input label {
+    flex: none; /* Let label take its natural width */
+}
+
+#dynamic-input input {
+    flex: none; /* Let input take its natural width */
+    max-width: 150px;
+}
+
+#test-price {
+    font-weight: bold;
+    color: #388E3C;
+    margin-top: 5px;
+}
+
+#window-options {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#window-options label {
+    margin-right: 15px;
+}
+
+#window-options p {
+    margin-top: 5px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+
+a {
+    color: #B2DFDB;
+}
